@@ -117,7 +117,7 @@ export default function Dashboard() {
                   placeholder="Score (1-45)" 
                   min="1" max="45"
                   value={newScore}
-                  onChange={e => setNewScore(e.target.value)}
+                  onChange={(e) => setNewScore(Number(e.target.value))}
                   required
                 />
                 <input 

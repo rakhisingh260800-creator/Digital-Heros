@@ -2,6 +2,7 @@ import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { AuthProvider } from "@/context/AuthContext";
+import { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Digital Heroes | Performance Meets Purpose",
