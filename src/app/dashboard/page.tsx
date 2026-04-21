@@ -20,8 +20,8 @@ export default function Dashboard() {
   const [newDate, setNewDate] = useState("");
 
   const charities = [
-    { id: '1', name: "Green Fairways Foundation", description: "Youth development through sport.", image: "https://images.unsplash.com/photo-1593113598332-cd288d649433" },
-    { id: '2', name: "Mental Health Mates", description: "Supporting mental wellness in athletes.", image: "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b" },
+    { id: '1', name: "Green Fairways Foundation", description: "Youth development through sport.", image_url: "https://images.unsplash.com/photo-1593113598332-cd288d649433" },
+    { id: '2', name: "Mental Health Mates", description: "Supporting mental wellness in athletes.", image_url: "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b" },
   ];
 
   const selectedCharity = charities.find(c => c.id === profile?.charity_id) || charities[0];
@@ -246,7 +246,7 @@ export default function Dashboard() {
                 </span>
               </div>
             </div>
-            {user.paymentStatus === 'Pending' && (
+            {profile?.payment_status === 'Pending' && (
               <div className="proof-upload glass-panel">
                 <AlertCircle size={16} className="text-gold" />
                 <div>
